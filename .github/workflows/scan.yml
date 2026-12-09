@@ -1,6 +1,8 @@
 name: scan
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "15 0 * * *"  # 00:15 UTC = 4:15 PM Pacific (standard time), just after the crypto daily close
   push:
     paths: ["paper/journal.csv", "scan_s1.py"]
 permissions:
