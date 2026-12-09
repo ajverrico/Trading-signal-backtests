@@ -1,0 +1,2 @@
+date,strategy_signals,trades_taken,discretionary_view,rule_breaks,notes
+2026-12-08,see signals.csv,0,"Market not ready for a reversal yet",0,"No-trade day reported by Antonio. Paper phase not formally started: daily scan not yet scheduled."
