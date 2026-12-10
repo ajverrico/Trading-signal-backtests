@@ -1,0 +1,24 @@
+name: backtest-s2
+on:
+  workflow_dispatch:
+  push:
+    paths: ["backtest_s2.py", ".github/workflows/backtest_s2.yml"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas numpy
+      - run: python backtest_s2.py
+      - name: Commit results
+        run: |
+          git config user.name "backtest-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add results
+          git commit -m "Strategy 2 results $(date -u +%F)" || echo "no changes"
+          git pull --rebase origin main && git push
