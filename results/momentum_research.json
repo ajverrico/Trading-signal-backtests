@@ -1,0 +1,209 @@
+{
+  "protocol": "Momentum research: Strategy 1 vs evidence-based variants.\n\nProtocol (protects the used 2024-2026 window):\n  1. Compare variants on the ORIGINAL 10 coins, 2019-2023 only.\n  2. Confirm on 10 HOLDOUT coins never used before, full 2019-Nov 2026.\nA variant replaces Strategy 1 only if it beats it in both steps.\nWrites results/momentum_research.json.\n",
+  "holdout_coins": [
+    "TRX",
+    "DOT",
+    "ATOM",
+    "ETC",
+    "XLM",
+    "BCH",
+    "FIL",
+    "UNI",
+    "NEAR",
+    "ALGO"
+  ],
+  "results": {
+    "S1 baseline": {
+      "step1_original_coins_2019_2023": {
+        "trades": 165,
+        "win_rate": 0.612,
+        "avg_win_R": 1.65,
+        "avg_loss_R": -0.88,
+        "profit_factor": 2.97,
+        "expectancy_R": 0.671,
+        "avg_days": 7.9,
+        "all_signals_expectancy_R": 0.551,
+        "start_equity": 10000.0,
+        "end_equity": 17264.55,
+        "total_return": 0.726,
+        "cagr": 0.115,
+        "max_drawdown": -0.051
+      },
+      "step2_holdout_coins_2019_2026": {
+        "trades": 218,
+        "win_rate": 0.518,
+        "avg_win_R": 1.37,
+        "avg_loss_R": -0.86,
+        "profit_factor": 1.72,
+        "expectancy_R": 0.296,
+        "avg_days": 7.7,
+        "all_signals_expectancy_R": 0.126,
+        "start_equity": 10000.0,
+        "end_equity": 13682.41,
+        "total_return": 0.368,
+        "cagr": 0.04,
+        "max_drawdown": -0.052
+      }
+    },
+    "V1 relative strength (top half by 4-week return)": {
+      "step1_original_coins_2019_2023": {
+        "trades": 162,
+        "win_rate": 0.617,
+        "avg_win_R": 1.6,
+        "avg_loss_R": -0.85,
+        "profit_factor": 3.05,
+        "expectancy_R": 0.666,
+        "avg_days": 8.0,
+        "all_signals_expectancy_R": 0.608,
+        "start_equity": 10000.0,
+        "end_equity": 17045.85,
+        "total_return": 0.705,
+        "cagr": 0.113,
+        "max_drawdown": -0.047
+      },
+      "step2_holdout_coins_2019_2026": {
+        "trades": 212,
+        "win_rate": 0.481,
+        "avg_win_R": 1.45,
+        "avg_loss_R": -0.85,
+        "profit_factor": 1.58,
+        "expectancy_R": 0.255,
+        "avg_days": 7.5,
+        "all_signals_expectancy_R": 0.166,
+        "start_equity": 10000.0,
+        "end_equity": 12989.31,
+        "total_return": 0.299,
+        "cagr": 0.034,
+        "max_drawdown": -0.059
+      }
+    },
+    "V2 ATR trailing stop, hold up to 14 days": {
+      "step1_original_coins_2019_2023": {
+        "trades": 148,
+        "win_rate": 0.574,
+        "avg_win_R": 1.68,
+        "avg_loss_R": -0.88,
+        "profit_factor": 2.56,
+        "expectancy_R": 0.589,
+        "avg_days": 10.1,
+        "all_signals_expectancy_R": 0.575,
+        "start_equity": 10000.0,
+        "end_equity": 15399.19,
+        "total_return": 0.54,
+        "cagr": 0.09,
+        "max_drawdown": -0.054
+      },
+      "step2_holdout_coins_2019_2026": {
+        "trades": 196,
+        "win_rate": 0.51,
+        "avg_win_R": 1.51,
+        "avg_loss_R": -0.93,
+        "profit_factor": 1.69,
+        "expectancy_R": 0.314,
+        "avg_days": 9.2,
+        "all_signals_expectancy_R": 0.243,
+        "start_equity": 10000.0,
+        "end_equity": 13449.81,
+        "total_return": 0.345,
+        "cagr": 0.038,
+        "max_drawdown": -0.062
+      }
+    },
+    "V3 hold up to 14 days (10-day-low trail kept)": {
+      "step1_original_coins_2019_2023": {
+        "trades": 145,
+        "win_rate": 0.593,
+        "avg_win_R": 1.67,
+        "avg_loss_R": -0.88,
+        "profit_factor": 2.76,
+        "expectancy_R": 0.631,
+        "avg_days": 10.4,
+        "all_signals_expectancy_R": 0.612,
+        "start_equity": 10000.0,
+        "end_equity": 15738.15,
+        "total_return": 0.574,
+        "cagr": 0.095,
+        "max_drawdown": -0.054
+      },
+      "step2_holdout_coins_2019_2026": {
+        "trades": 196,
+        "win_rate": 0.515,
+        "avg_win_R": 1.55,
+        "avg_loss_R": -0.94,
+        "profit_factor": 1.75,
+        "expectancy_R": 0.344,
+        "avg_days": 9.3,
+        "all_signals_expectancy_R": 0.26,
+        "start_equity": 10000.0,
+        "end_equity": 13840.32,
+        "total_return": 0.384,
+        "cagr": 0.042,
+        "max_drawdown": -0.055
+      }
+    },
+    "V4 volatility contraction before breakout": {
+      "step1_original_coins_2019_2023": {
+        "trades": 59,
+        "win_rate": 0.559,
+        "avg_win_R": 1.49,
+        "avg_loss_R": -1.01,
+        "profit_factor": 1.88,
+        "expectancy_R": 0.39,
+        "avg_days": 6.9,
+        "all_signals_expectancy_R": 0.4,
+        "start_equity": 10000.0,
+        "end_equity": 11204.74,
+        "total_return": 0.12,
+        "cagr": 0.023,
+        "max_drawdown": -0.033
+      },
+      "step2_holdout_coins_2019_2026": {
+        "trades": 83,
+        "win_rate": 0.47,
+        "avg_win_R": 1.36,
+        "avg_loss_R": -0.9,
+        "profit_factor": 1.34,
+        "expectancy_R": 0.161,
+        "avg_days": 7.3,
+        "all_signals_expectancy_R": 0.164,
+        "start_equity": 10000.0,
+        "end_equity": 10650.66,
+        "total_return": 0.065,
+        "cagr": 0.008,
+        "max_drawdown": -0.056
+      }
+    },
+    "V5 relative strength + ATR trailing stop": {
+      "step1_original_coins_2019_2023": {
+        "trades": 145,
+        "win_rate": 0.572,
+        "avg_win_R": 1.7,
+        "avg_loss_R": -0.87,
+        "profit_factor": 2.61,
+        "expectancy_R": 0.599,
+        "avg_days": 10.2,
+        "all_signals_expectancy_R": 0.639,
+        "start_equity": 10000.0,
+        "end_equity": 15372.25,
+        "total_return": 0.537,
+        "cagr": 0.09,
+        "max_drawdown": -0.052
+      },
+      "step2_holdout_coins_2019_2026": {
+        "trades": 186,
+        "win_rate": 0.5,
+        "avg_win_R": 1.62,
+        "avg_loss_R": -0.91,
+        "profit_factor": 1.78,
+        "expectancy_R": 0.356,
+        "avg_days": 9.4,
+        "all_signals_expectancy_R": 0.251,
+        "start_equity": 10000.0,
+        "end_equity": 13772.31,
+        "total_return": 0.377,
+        "cagr": 0.041,
+        "max_drawdown": -0.068
+      }
+    }
+  }
+}
